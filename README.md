@@ -17,10 +17,10 @@ home.
 
 ## What belongs here
 
-A kit earns its place if a real engagement produced it and the next engagement
-of the same shape would want it again. The kit compounds; the individual job
-does not. If a script only ever made sense for one client's one problem, it
-belongs in that engagement's notes, not here.
+A kit earns its place if it solves a recurring troubleshooting problem and
+the next case of the same shape would want it again. The kit compounds; the
+individual job does not. If a script only ever made sense for one machine's
+one problem, it belongs in working notes, not here.
 
 ## Rules for anything in this folder
 
@@ -73,8 +73,8 @@ stranger who is entitled to be suspicious.
 ## Status honesty
 
 "Tested" means fixtures with known answers pass. It does not mean the kit has
-survived contact with a real client's machine. Kits that have run in a real
-engagement should say so, and say what broke.
+been run outside those fixtures on a real machine. Kits that have been run
+on real machines should say so, and say what broke.
 
 ## Licence
 
